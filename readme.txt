@@ -1,4 +1,4 @@
-# Konferencijų registracijos sistema (SD2)
+# Konferencijų registracijos sistema (SD1 ir SD2)
 
 1) Download the project
 Clone the repository or download it as ZIP and extract it.
